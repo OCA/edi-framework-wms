@@ -1,0 +1,2 @@
+odoo-addon-edi_send_once_oca @ git+https://github.com/OCA/edi-framework.git@refs/pull/424/head#subdirectory=edi_send_once_oca
+odoo-addon-product_packaging @ git+https://github.com/OCA/product-attribute.git@refs/pull/2320/head#subdirectory=product_packaging
