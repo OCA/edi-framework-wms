@@ -1,0 +1,4 @@
+odoo-addon-edi_stock_oca @ git+https://github.com/OCA/edi-framework.git@refs/pull/419/head#subdirectory=edi_stock_oca
+odoo-addon-edi_stock_picking_batch_oca @ git+https://github.com/OCA/edi-framework.git@refs/pull/420/head#subdirectory=edi_stock_picking_batch_oca
+odoo-addon-edi_wms_stock_output_oca @ git+https://github.com/OCA/edi-framework-wms.git@refs/pull/6/head#subdirectory=edi_wms_stock_output_oca
+odoo-addon-edi_send_once_oca @ git+https://github.com/OCA/edi-framework.git@refs/pull/424/head#subdirectory=edi_send_once_oca
