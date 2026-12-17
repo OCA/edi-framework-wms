@@ -1,0 +1,5 @@
+odoo-addon-edi_send_once_oca @ git+https://github.com/OCA/edi-framework.git@refs/pull/424/head#subdirectory=edi_send_once_oca
+odoo-addon-edi_wms_stock_output_oca @ git+https://github.com/OCA/edi-framework-wms.git@refs/pull/6/head#subdirectory=edi_wms_stock_output_oca
+odoo-addon-edi_wms_stock_batch_output_oca @ git+https://github.com/OCA/edi-framework-wms.git@refs/pull/8/head#subdirectory=edi_wms_stock_batch_output_oca
+odoo-addon-edi_wms_stock_movement_oca @ git+https://github.com/OCA/edi-framework-wms.git@refs/pull/11/head#subdirectory=edi_wms_stock_movement_oca
+odoo-addon-edi_wms_stock_reception_oca @ git+https://github.com/OCA/edi-framework-wms.git@refs/pull/13/head#subdirectory=edi_wms_stock_reception_oca
