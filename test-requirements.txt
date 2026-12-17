@@ -1,0 +1,1 @@
+odoo-addon-edi_wms_stock_movement_oca @ git+https://github.com/OCA/edi-framework-wms.git@refs/pull/11/head#subdirectory=edi_wms_stock_movement_oca
